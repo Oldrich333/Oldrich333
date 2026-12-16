@@ -46,9 +46,9 @@ Drop-in custom compact prompts for Claude Code and Codex CLI that stop a long-ru
 
 Orchestrated intelligence. Dozens to hundreds of AI "brains" collaborating the way a multidisciplinary research institute would. Not a chatbot, not a single large model with tools — an *institute of models* with governance, memory, specialisation, and long-horizon goals. A path toward AGI/ASI through collective intelligence, not a bigger transformer.
 
-### 🐝 [Hive](https://github.com/Oldrich333/hive) — in production, preview public
+### 🐝 [Hive](https://github.com/Oldrich333/hive) — in production
 
-The firm OS. Autonomous business operations where AI agents run the day-to-day — customer work, research, decisions, coordination. Built on a living catalog of operational state and persistent institutional memory. The thesis: a 100-agent team running 24/7 with perfect memory beats a 100-person team who forgets. Running real businesses in production today; [public preview is up](https://github.com/Oldrich333/hive) (no code yet), and the generally useful pieces get extracted as standalone repos — raisin, full-review, ax-headers, smart-read, and hard-compact all came out of it. If you're building something similar, reach out.
+An agentic system built to run whole companies, large ones included. It's what I'm working on now — more when it's ready. If you're building something similar, reach out.
 
 ### 📚 HCA — in development
 
